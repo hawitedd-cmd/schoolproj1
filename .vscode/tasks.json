@@ -1,0 +1,15 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Build and run aboutme.cpp",
+			"type": "shell",
+			"command": "$env:PATH = 'C:\\msys64\\ucrt64\\bin;' + $env:PATH; & 'C:\\msys64\\ucrt64\\bin\\g++.exe' 'C:\\Users\\HomePC\\Desktop\\aboutme\\aboutme.cpp' -o 'C:\\Users\\HomePC\\Desktop\\aboutme\\aboutme.exe'; if ($LASTEXITCODE -eq 0) { @('Alex','BCS','Reading','Technology','To build software','Giving computers instructions','Pizza') | & 'C:\\Users\\HomePC\\Desktop\\aboutme\\aboutme.exe' } else { exit $LASTEXITCODE }",
+			"isBackground": false,
+			"problemMatcher": [
+				"$gcc"
+			],
+			"group": "build"
+		}
+	]
+}
